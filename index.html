@@ -13,27 +13,30 @@
 <meta property="og:title" content="Royal Target — Indie Pop Music &amp; Photography">
 <meta property="og:description" content="Munich-based indie pop solo project. Music, photography, and merch.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://royaltarget.de">
+<link rel="canonical" href="https://royaltarget.de/">
+<meta property="og:url" content="https://royaltarget.de/">
 <meta property="og:image" content="https://royaltarget.de/images/og-image.jpeg">
 <meta property="og:image:secure_url" content="https://royaltarget.de/images/og-image.jpeg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Royal Target — Indie Pop aus München">
+<meta property="og:image:alt" content="Royal Target — Indie pop from Munich">
 <meta property="og:site_name" content="Royal Target">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Royal Target — Indie Pop Music &amp; Photography">
 <meta name="twitter:description" content="Munich-based indie pop solo project. Music, photography, and merch.">
 <meta name="twitter:image" content="https://royaltarget.de/images/og-image.jpeg">
+<link rel="preload" href="fonts/big-shoulders-v4-latin-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/special-elite-v20-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* === LOCAL FONTS (DSGVO-konform, keine externen Anfragen) === */
-@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/big-shoulders-display-v4-latin-500.woff2') format('woff2'),url('fonts/big-shoulders-v4-latin-500.woff2') format('woff2')}
-@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/big-shoulders-display-v4-latin-600.woff2') format('woff2'),url('fonts/big-shoulders-v4-latin-600.woff2') format('woff2')}
-@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/big-shoulders-display-v4-latin-700.woff2') format('woff2'),url('fonts/big-shoulders-v4-latin-700.woff2') format('woff2')}
-@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:800;font-display:swap;src:url('fonts/big-shoulders-display-v4-latin-800.woff2') format('woff2'),url('fonts/big-shoulders-v4-latin-800.woff2') format('woff2')}
-@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:900;font-display:swap;src:url('fonts/big-shoulders-display-v4-latin-900.woff2') format('woff2'),url('fonts/big-shoulders-v4-latin-900.woff2') format('woff2')}
-@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/big-shoulders-display-v4-latin-regular.woff2') format('woff2'),url('fonts/big-shoulders-v4-latin-regular.woff2') format('woff2')}
+@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/big-shoulders-v4-latin-500.woff2') format('woff2'),url('fonts/big-shoulders-display-v4-latin-500.woff2') format('woff2')}
+@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/big-shoulders-v4-latin-600.woff2') format('woff2'),url('fonts/big-shoulders-display-v4-latin-600.woff2') format('woff2')}
+@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/big-shoulders-v4-latin-700.woff2') format('woff2'),url('fonts/big-shoulders-display-v4-latin-700.woff2') format('woff2')}
+@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:800;font-display:swap;src:url('fonts/big-shoulders-v4-latin-800.woff2') format('woff2'),url('fonts/big-shoulders-display-v4-latin-800.woff2') format('woff2')}
+@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:900;font-display:swap;src:url('fonts/big-shoulders-v4-latin-900.woff2') format('woff2'),url('fonts/big-shoulders-display-v4-latin-900.woff2') format('woff2')}
+@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/big-shoulders-v4-latin-regular.woff2') format('woff2'),url('fonts/big-shoulders-display-v4-latin-regular.woff2') format('woff2')}
 @font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:300;font-display:swap;src:url('fonts/barlow-condensed-v13-latin-300.woff2') format('woff2')}
 @font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/barlow-condensed-v13-latin-regular.woff2') format('woff2')}
 @font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/barlow-condensed-v13-latin-600.woff2') format('woff2')}
@@ -55,7 +58,7 @@ nav{position:fixed;top:0;width:100%;z-index:100;background:rgba(10,20,68,.95);ba
 .nav-links{display:flex;gap:2rem;list-style:none}
 .nav-links a{color:var(--cream);text-decoration:none;font-family:'Big Shoulders Display',sans-serif;font-weight:700;font-size:.95rem;letter-spacing:2px;text-transform:uppercase;transition:color .3s;position:relative}
 .nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;background:var(--red);transition:width .3s}
-.nav-links a:hover::after{width:100%}.nav-links a:hover{color:var(--red)}
+.nav-links a:hover::after{width:100%}.nav-links a:hover{color:#ff5c5c}
 .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:5px}
 .hamburger span{width:28px;height:2px;background:var(--cream);transition:all .3s}
 .hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;background:var(--deep-navy);overflow:hidden}
@@ -80,10 +83,6 @@ section{padding:5rem 2rem}
 .about-content{max-width:800px;margin:0 auto;text-align:center;position:relative;z-index:2}
 .about-text{font-size:1.25rem;line-height:1.8;color:rgba(245,240,232,.85);font-weight:300;margin-bottom:2rem}
 .about-text strong{color:var(--aged-gold);font-weight:600}
-.pq{background:rgba(255,255,255,.05);color:var(--cream);padding:2.5rem 3rem;margin:3rem auto;max-width:700px;position:relative;border-left:5px solid var(--red)}
-.pq::before{content:'\201C';font-family:'Playfair Display',serif;font-size:5rem;color:var(--red);position:absolute;top:-10px;left:15px;line-height:1}
-.pq p{font-family:'Special Elite',cursive;font-size:1.15rem;line-height:1.7;padding-left:1rem}
-.pq cite{display:block;margin-top:1rem;font-family:'Big Shoulders Display',sans-serif;font-style:normal;font-weight:700;color:var(--aged-gold);letter-spacing:2px;text-transform:uppercase;font-size:.9rem;padding-left:1rem}
 .gallery{margin-top:3rem;overflow:hidden;position:relative;z-index:2}
 .gallery-track{display:flex;gap:1rem;animation:galleryScroll 30s linear infinite;width:max-content}
 .gallery-track:hover{animation-play-state:paused}
@@ -96,7 +95,7 @@ section{padding:5rem 2rem}
 .sc{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:all .3s;position:relative;overflow:hidden;text-decoration:none;color:var(--cream);display:block}
 .sc::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background:var(--red);transform:scaleY(0);transition:transform .3s;transform-origin:bottom;z-index:2}
 .sc:hover::before{transform:scaleY(1)}.sc:hover{border-color:rgba(255,255,255,.25);transform:translateY(-3px)}
-.sc-cover{width:100%;aspect-ratio:1;object-fit:cover;display:block;filter:brightness(.85);transition:filter .3s}
+.sc-cover{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block;filter:brightness(.85);transition:filter .3s}
 .sc:hover .sc-cover{filter:brightness(1)}
 .sc-info{padding:1.2rem 1.5rem}
 .sy{font-family:'Special Elite',cursive;font-size:.8rem;color:var(--aged-gold);letter-spacing:2px;margin-bottom:.4rem}
@@ -108,8 +107,6 @@ section{padding:5rem 2rem}
 .sc-icon:hover svg{fill:#fff}
 .sc-icon.apple:hover{background:#e02020}
 .sc-icon.spotify:hover{background:#1DB954}
-.pi{position:absolute;top:1rem;right:1rem;font-size:1.2rem;opacity:0;transition:opacity .3s;z-index:2;background:rgba(224,32,32,.8);width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center}
-.sc:hover .pi{opacity:1}
 .ml{display:flex;justify-content:center;gap:2.5rem;margin-top:3rem;flex-wrap:wrap}
 .mlk{display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:14px;transition:all .3s;text-decoration:none}
 .mlk svg{width:48px;height:48px;fill:rgba(245,240,232,.5);transition:all .3s}
@@ -129,7 +126,6 @@ section{padding:5rem 2rem}
 .album-title{font-family:'Big Shoulders Display',sans-serif;font-size:2rem;font-weight:900;letter-spacing:2px;margin:.5rem 0}
 @media(max-width:768px){.album-link{flex-direction:column}.album-cover{width:100%;height:auto}}
 .playlist-heading{font-family:'Big Shoulders Display',sans-serif;font-size:1.6rem;font-weight:700;color:var(--aged-gold);text-align:center;text-transform:uppercase;letter-spacing:4px;margin:3rem 0 1.5rem}
-.explore{background:var(--warm-white)}
 .wip{position:relative;overflow:hidden;min-height:700px}
 .wip-bg{position:absolute;inset:0;background:url('images/gallery-studio.jpeg') center/cover no-repeat;filter:brightness(.4);z-index:0}
 .wip .st{color:var(--cream);position:relative;z-index:2}
@@ -140,21 +136,23 @@ section{padding:5rem 2rem}
 .sticker:hover{transform:scale(1.08);filter:drop-shadow(6px 10px 20px rgba(0,0,0,.8));z-index:10}
 .sticker img{width:100%;height:100%;object-fit:cover;display:block;background:#0a1444}
 .sticker.contain img{object-fit:contain}
-.sticker-label{position:absolute;bottom:-8px;left:50%;transform:translateX(-50%);background:var(--red);color:var(--cream);font-family:'Big Shoulders Display',sans-serif;font-weight:700;font-size:.75rem;letter-spacing:2px;text-transform:uppercase;padding:.3rem .8rem;white-space:nowrap}
+.sticker-label{position:absolute;bottom:-8px;left:50%;transform:translateX(-50%);background:#c41919;color:var(--cream);font-family:'Big Shoulders Display',sans-serif;font-weight:700;font-size:.75rem;letter-spacing:2px;text-transform:uppercase;padding:.3rem .8rem;white-space:nowrap}
 .sticker-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:50px;height:50px;background:rgba(224,32,32,.85);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.2rem;opacity:0;transition:opacity .3s}
-.sticker:hover .sticker-play{opacity:1}
+.sticker:hover .sticker-play,.sticker:focus-visible .sticker-play{opacity:1}
+@media(hover:none){.sticker-play{opacity:.9}}
+@media(min-width:769px) and (max-width:1100px){.sticker-board{min-height:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:2.5rem 2rem;padding:1rem 0 2rem}.sticker{position:relative!important;left:auto!important;top:auto!important}}
 .sticker-type{position:absolute;top:8px;right:8px;background:rgba(10,20,68,.8);color:var(--aged-gold);font-family:'Special Elite',cursive;font-size:.65rem;padding:.2rem .5rem;letter-spacing:1px}
 .wip-player-overlay{display:none;position:fixed;inset:0;background:rgba(6,14,48,.92);z-index:1000;justify-content:center;align-items:center;flex-direction:column}
 .wip-player-overlay.active{display:flex}
 .wip-player-close{position:absolute;top:2rem;right:2rem;color:var(--cream);font-size:2rem;cursor:pointer;background:none;border:none;font-family:'Big Shoulders Display',sans-serif}
 .wip-player-title{font-family:'Big Shoulders Display',sans-serif;font-size:2rem;color:var(--cream);margin-bottom:1.5rem;letter-spacing:3px;text-transform:uppercase}
 .wip-player-content{max-width:600px;width:90%}
-.wip-player-content audio,.wip-player-content video{width:100%;border-radius:4px;outline:none}
+.wip-player-content audio,.wip-player-content video{width:100%;border-radius:4px}
 .wip-lyrics{margin-top:1.5rem;max-height:300px;overflow-y:auto;padding:1rem;background:rgba(10,20,68,.5);border:1px solid rgba(255,255,255,.1);border-radius:4px}
 .wip-lyrics p{color:rgba(245,240,232,.7);font-family:'Barlow Condensed',sans-serif;font-size:1rem;line-height:1.8;font-weight:300;margin-bottom:.3rem}
 .wip-lyrics .chord{color:var(--aged-gold);font-family:'Special Elite',cursive;font-size:.85rem;margin-bottom:0;margin-top:.8rem}
 .wip-lyrics .section{color:var(--red);font-family:'Big Shoulders Display',sans-serif;font-weight:700;font-size:.9rem;letter-spacing:2px;text-transform:uppercase;margin-top:1.2rem;margin-bottom:.3rem}
-@media(max-width:768px){.sticker-board{min-height:auto;display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding:1rem}.sticker{position:relative!important;transform:rotate(0deg)!important;width:100%!important;height:auto!important;aspect-ratio:1}.sticker img{height:100%}.sticker.contain img{object-fit:contain}}
+@media(max-width:768px){.sticker-board{min-height:auto;display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding:1rem}.sticker{position:relative!important;left:auto!important;top:auto!important;transform:rotate(0deg)!important;width:100%!important;height:auto!important;aspect-ratio:1}.sticker img{height:100%}.sticker.contain img{object-fit:contain}}
 .featured{position:relative;overflow:hidden;min-height:500px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:5rem 2rem}
 .featured-bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:brightness(.35);z-index:0}
 .featured .st{color:var(--cream);position:relative;z-index:2}
@@ -163,8 +161,6 @@ section{padding:5rem 2rem}
 .featured-sub{font-family:'Special Elite',cursive;font-size:1rem;color:var(--aged-gold);letter-spacing:3px;text-transform:uppercase;position:relative;z-index:2;margin-bottom:.5rem}
 .featured-title{font-family:'Big Shoulders Display',sans-serif;font-size:3rem;font-weight:900;color:var(--cream);letter-spacing:4px;text-transform:uppercase;position:relative;z-index:2;margin-bottom:.8rem}
 .featured-desc{font-size:1.15rem;color:rgba(245,240,232,.8);font-weight:300;line-height:1.8;max-width:600px;position:relative;z-index:2;margin-bottom:2rem}
-.featured-btn{display:inline-block;padding:1rem 2.5rem;border:2px solid var(--cream);color:var(--cream);text-decoration:none;font-family:'Big Shoulders Display',sans-serif;font-weight:700;font-size:1rem;letter-spacing:3px;text-transform:uppercase;transition:all .3s;position:relative;z-index:2;background:rgba(10,20,68,.8)}
-.featured-btn:hover{background:var(--red);border-color:var(--red);transform:translateY(-3px)}
 .featured-links{display:flex;gap:2rem;justify-content:center;flex-wrap:wrap;position:relative;z-index:2}
 .featured-icon{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;transition:all .3s;border-radius:12px}
 .featured-icon svg{width:44px;height:44px;fill:rgba(245,240,232,.7);transition:all .3s}
@@ -185,8 +181,6 @@ section{padding:5rem 2rem}
 .fullsec-icon a.c-instagram:hover{background:#E1306C}
 .fullsec-icon a.c-redbubble:hover{background:#e02020}
 .fullsec-text{font-size:1.15rem;color:rgba(245,240,232,.8);font-weight:300;line-height:1.8;max-width:600px;position:relative;z-index:2;margin-bottom:2rem}
-.fullsec-btn{display:inline-block;padding:1rem 2.5rem;border:2px solid var(--cream);color:var(--cream);text-decoration:none;font-family:'Big Shoulders Display',sans-serif;font-weight:700;font-size:1rem;letter-spacing:3px;text-transform:uppercase;transition:all .3s;position:relative;z-index:2;background:rgba(10,20,68,.8)}
-.fullsec-btn:hover{background:var(--red);border-color:var(--red);transform:translateY(-3px)}
 @media(max-width:768px){.fullsec{min-height:400px;padding:4rem 1.5rem}}
 .press{position:relative;overflow:hidden;text-align:center;padding:5rem 2rem}
 .press-bg{position:absolute;inset:0;background:url('images/press-bg.jpeg') center/cover no-repeat;filter:brightness(.45);z-index:0}
@@ -220,19 +214,254 @@ section{padding:5rem 2rem}
 .lb:hover{background:var(--navy);color:var(--cream)}
 footer{background:var(--deep-navy);color:rgba(245,240,232,.5);text-align:center;padding:2rem;font-size:.85rem;font-weight:300;border-top:2px solid var(--red)}
 footer a{color:rgba(245,240,232,.7);text-decoration:none;margin:0 1rem;transition:color .3s}
-footer a:hover{color:var(--red)}
+footer a:hover{color:#ff5c5c}
 .fl{margin-bottom:1rem}
 .fi{opacity:0;transform:translateY(30px);transition:all .8s cubic-bezier(.25,.46,.45,.94)}
 .fi.visible{opacity:1;transform:translateY(0)}
-@media(max-width:768px){.hero-title{font-size:2.8rem;letter-spacing:4px}.hero-sub{font-size:1rem}.roundel{width:200px;height:200px}.roundel::before{width:130px;height:130px}.roundel::after{width:72px;height:72px}.st{font-size:2.2rem}.dg{grid-template-columns:1fr;gap:1.5rem}.sg{grid-template-columns:1fr}.nav-links{display:none}.hamburger{display:flex}.nav-links.active{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:rgba(10,20,68,.98);padding:1.5rem 2rem;gap:1.2rem}.pq{padding:2rem 1.5rem}.ml{gap:1rem}.mlk{padding:.7rem 1.2rem;font-size:.85rem}}
+@media(max-width:768px){.hero-title{font-size:2.8rem;letter-spacing:4px}.hero-sub{font-size:1rem}.roundel{width:200px;height:200px}.roundel::before{width:130px;height:130px}.roundel::after{width:72px;height:72px}.st{font-size:2.2rem}.sg{grid-template-columns:1fr}.nav-links{display:none}.hamburger{display:flex}.nav-links.active{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:rgba(10,20,68,.98);padding:1.5rem 2rem;gap:1.2rem}.ml{gap:1rem}}
+nav.scrolled{padding:.5rem 2rem}
+section[id]{scroll-margin-top:64px}
+.sc[id]{scroll-margin-top:90px}
+.sc.hl{border-color:var(--aged-gold);box-shadow:0 0 0 2px var(--aged-gold)}
+a:focus-visible,button:focus-visible,[role=button]:focus-visible{outline:2px solid var(--aged-gold);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;z-index:300;background:var(--red);color:var(--cream);padding:.6rem 1rem;font-family:'Big Shoulders Display',sans-serif;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-decoration:none}
+.skip:focus{left:1rem;top:1rem}
+.epk{max-width:1000px;margin:4rem auto 0;position:relative;z-index:2;text-align:left;border-top:1px solid rgba(245,240,232,.15);padding-top:2.5rem}
+.epk .playlist-heading{margin-top:0}
+.epk-grid{display:grid;grid-template-columns:3fr 2fr;gap:2.5rem}
+.epk-bio{font-size:1.1rem;line-height:1.8;color:rgba(245,240,232,.85);font-weight:300}
+.epk-facts{list-style:none;font-size:1rem;line-height:1.6;color:rgba(245,240,232,.8);font-weight:300}
+.epk-facts li{padding:.45rem 0;border-bottom:1px solid rgba(245,240,232,.1)}
+.epk-facts b{display:block;font-family:'Special Elite',cursive;font-weight:400;font-size:.75rem;letter-spacing:2px;color:var(--aged-gold);text-transform:uppercase}
+.epk a{color:var(--cream)}
+.btn-line{display:inline-block;margin-top:1.2rem;padding:.6rem 1.4rem;border:2px solid var(--cream);color:var(--cream);background:rgba(10,20,68,.6);font-family:'Big Shoulders Display',sans-serif;font-weight:700;font-size:.9rem;letter-spacing:2px;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:all .3s}
+.btn-line:hover{background:var(--red);border-color:var(--red)}
+.connect-notes{max-width:640px;margin:3rem auto 0;display:flex;flex-direction:column;gap:1.5rem}
+.connect-note{font-size:1.05rem;line-height:1.7;color:rgba(245,240,232,.75);font-weight:300}
+.connect-note strong{color:var(--aged-gold);font-weight:600}
+@media(max-width:768px){.epk-grid{grid-template-columns:1fr;gap:1.5rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gallery-track,.roundel,.scroll-ind{animation:none}.fi{opacity:1;transform:none;transition:none}.fullsec-bg{transition:none}}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "MusicGroup",
+ "name": "Royal Target",
+ "url": "https://royaltarget.de/",
+ "image": "https://royaltarget.de/images/og-image.jpeg",
+ "logo": "https://royaltarget.de/apple-touch-icon.png",
+ "description": "Munich-based indie pop solo project of André Lange, influenced by The Smiths, The Cure, Joy Division and New Order.",
+ "genre": [
+  "Indie Pop",
+  "Jangle Pop",
+  "Post-Punk"
+ ],
+ "foundingDate": "2019",
+ "foundingLocation": {
+  "@type": "Place",
+  "name": "Munich, Germany"
+ },
+ "member": {
+  "@type": "Person",
+  "name": "André Lange"
+ },
+ "email": "info@royaltarget.de",
+ "sameAs": [
+  "https://open.spotify.com/artist/3mjuUgZMPurmTgMnklN2g3",
+  "https://music.apple.com/de/artist/royal-target/1476131156",
+  "https://royaltarget.bandcamp.com",
+  "https://soundcloud.com/smiths1967",
+  "https://www.instagram.com/royal.target/",
+  "https://www.facebook.com/royaltargetmusic",
+  "https://www.youtube.com/@royaltarget7388",
+  "https://www.jango.com/music/Royal+Target"
+ ],
+ "album": [
+  {
+   "@type": "MusicAlbum",
+   "name": "Rough Mix",
+   "datePublished": "2019",
+   "numTracks": 11,
+   "url": "https://open.spotify.com/album/5fKsojur9c8gw00XVvQdI9",
+   "sameAs": [
+    "https://music.apple.com/de/album/rough-mix/1476130735"
+   ],
+   "image": "https://royaltarget.de/images/rough-mix.jpg"
+  }
+ ],
+ "track": [
+  {
+   "@type": "MusicRecording",
+   "name": "Fear to Fail",
+   "datePublished": "2023",
+   "url": "https://open.spotify.com/intl-de/track/2wJzEpzM0EdKCea0LcOXzv",
+   "sameAs": [
+    "https://music.apple.com/de/album/fear-to-fail-single/1662076701"
+   ],
+   "image": "https://royaltarget.de/images/fear-to-fail.jpeg"
+  },
+  {
+   "@type": "MusicRecording",
+   "name": "Losing Your Way",
+   "datePublished": "2022",
+   "url": "https://open.spotify.com/intl-de/track/70ZNMwPRtuVJSyyCDwQK4v",
+   "sameAs": [
+    "https://music.apple.com/de/album/losing-your-way-single/1611886869"
+   ],
+   "image": "https://royaltarget.de/images/losing-your-way.jpeg"
+  },
+  {
+   "@type": "MusicRecording",
+   "name": "I'm Only Sleeping",
+   "datePublished": "2021",
+   "url": "https://open.spotify.com/intl-de/track/14V2cl5MlVf2MtaKZha6rs",
+   "sameAs": [
+    "https://music.apple.com/de/album/im-only-sleeping-single/1599174465"
+   ],
+   "image": "https://royaltarget.de/images/im-only-sleeping.jpeg"
+  },
+  {
+   "@type": "MusicRecording",
+   "name": "Suddenly",
+   "datePublished": "2021",
+   "url": "https://open.spotify.com/intl-de/track/5UKu2T9UwXEkRb76rKelEC",
+   "sameAs": [
+    "https://music.apple.com/de/album/suddenly-single/1586760128"
+   ],
+   "image": "https://royaltarget.de/images/suddenly.jpeg"
+  },
+  {
+   "@type": "MusicRecording",
+   "name": "The Ocean",
+   "datePublished": "2021",
+   "url": "https://open.spotify.com/intl-de/track/5zeMnXrvnJH6cVLtexR74S",
+   "sameAs": [
+    "https://music.apple.com/de/album/the-ocean-single/1566772805"
+   ],
+   "image": "https://royaltarget.de/images/the-ocean.jpeg"
+  },
+  {
+   "@type": "MusicRecording",
+   "name": "Sitting Alone",
+   "datePublished": "2020",
+   "url": "https://open.spotify.com/intl-de/track/0M1gB3wefnB7V90vvSaTgs",
+   "sameAs": [
+    "https://music.apple.com/de/album/sitting-alone/1512653087?i=1512653102"
+   ],
+   "image": "https://royaltarget.de/images/sitting-alone.jpeg"
+  },
+  {
+   "@type": "MusicRecording",
+   "name": "What Do I Know",
+   "datePublished": "2020",
+   "url": "https://open.spotify.com/intl-de/track/7meYe4IOh9Kpe6Z3KoYS8s",
+   "sameAs": [
+    "https://music.apple.com/de/album/what-do-i-know/1536926392?i=1536926394"
+   ],
+   "image": "https://royaltarget.de/images/what-do-i-know.jpeg"
+  },
+  {
+   "@type": "MusicRecording",
+   "name": "My Love for Me",
+   "datePublished": "2020",
+   "url": "https://open.spotify.com/intl-de/track/7EMklFrCY6e67Z6c0zrFC8",
+   "sameAs": [
+    "https://music.apple.com/de/album/my-love-for-me/1516061406?i=1516061434"
+   ],
+   "image": "https://royaltarget.de/images/my-love-for-me.jpeg"
+  },
+  {
+   "@type": "MusicRecording",
+   "name": "Leave Her",
+   "datePublished": "2020",
+   "url": "https://open.spotify.com/intl-de/track/4sfMD1L9R6qERRCyvgrixG",
+   "sameAs": [
+    "https://music.apple.com/de/album/leave-her/1499310869?i=1499310870"
+   ],
+   "image": "https://royaltarget.de/images/leave-her.jpeg"
+  },
+  {
+   "@type": "MusicRecording",
+   "name": "See the Sun",
+   "datePublished": "2020",
+   "url": "https://open.spotify.com/intl-de/track/5LsAx36mmt5KdA0uS0cYrK",
+   "sameAs": [
+    "https://music.apple.com/de/album/see-the-sun-single/1543669299"
+   ],
+   "image": "https://royaltarget.de/images/see-the-sun.jpeg"
+  },
+  {
+   "@type": "MusicRecording",
+   "name": "Come and See Me",
+   "datePublished": "2020",
+   "url": "https://open.spotify.com/intl-de/track/1C5swvZeU9D94aTAhvFKCY",
+   "sameAs": [
+    "https://music.apple.com/de/album/come-and-see-me/1529236008?i=1529236015"
+   ],
+   "image": "https://royaltarget.de/images/come-and-see-me.jpeg"
+  },
+  {
+   "@type": "MusicRecording",
+   "name": "Little World",
+   "datePublished": "2020",
+   "url": "https://open.spotify.com/intl-de/track/2NaZx0rTkGSfPeVNUYKzAy",
+   "sameAs": [
+    "https://music.apple.com/de/album/little-world/1536926246?i=1536926255"
+   ],
+   "image": "https://royaltarget.de/images/little-world.jpeg"
+  },
+  {
+   "@type": "MusicRecording",
+   "name": "Brickheads",
+   "datePublished": "2020",
+   "url": "https://open.spotify.com/intl-de/track/0Cyq6gTpqQzj3a0Vy22mXU",
+   "sameAs": [
+    "https://music.apple.com/de/album/brickheads/1480333652?i=1480333657"
+   ],
+   "image": "https://royaltarget.de/images/brickheads.jpeg"
+  },
+  {
+   "@type": "MusicRecording",
+   "name": "By My Side",
+   "datePublished": "2019",
+   "url": "https://open.spotify.com/intl-de/track/13JivgNXmKpDtef489uHLT",
+   "sameAs": [
+    "https://music.apple.com/de/album/by-my-side/1489806133?i=1489806136"
+   ],
+   "image": "https://royaltarget.de/images/by-my-side.jpeg"
+  },
+  {
+   "@type": "MusicRecording",
+   "name": "My Girl",
+   "datePublished": "2019",
+   "url": "https://open.spotify.com/intl-de/track/0blcGE9qEe4zYuORi9Cbtf",
+   "sameAs": [
+    "https://music.apple.com/de/album/my-girl/1479808822?i=1479808823"
+   ],
+   "image": "https://royaltarget.de/images/my-girl.jpeg"
+  },
+  {
+   "@type": "MusicRecording",
+   "name": "Get Out of My Mind",
+   "datePublished": "2019",
+   "url": "https://open.spotify.com/intl-de/track/41LUnGLmN3WFCxS3ZJQa0U",
+   "sameAs": [
+    "https://music.apple.com/de/album/get-out-of-my-mind/1481680749?i=1481680750"
+   ],
+   "image": "https://royaltarget.de/images/get-out-of-my-mind.jpeg"
+  }
+ ]
+}
+</script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-apple" viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></symbol><symbol id="i-spotify" viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></symbol></svg>
+<a class="skip" href="#music">Skip to music</a>
 
 <nav>
-<a href="#" class="nav-logo" onclick="showMain();return false;"><span class="rm"></span>Royal Target</a>
-<button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
-<ul class="nav-links">
+<a href="#" class="nav-logo" onclick="goHome();return false;"><span class="rm" aria-hidden="true"></span>Royal Target</a>
+<button class="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
+<ul class="nav-links" id="navlinks">
 <li><a href="#about" onclick="showMain()">About</a></li>
 <li><a href="#music" onclick="showMain()">Music</a></li>
 <li><a href="#wip" onclick="showMain()">WIP</a></li>
@@ -248,23 +477,23 @@ footer a:hover{color:var(--red)}
 <section class="hero">
 <div class="hero-bg"></div>
 <div class="hero-content">
-<div class="roundel"></div>
+<div class="roundel" aria-hidden="true"></div>
 <h1 class="hero-title">Royal Target</h1>
 <p class="hero-sub">Indie Pop &middot; Photography &middot; Munich</p>
 <p class="hero-tag">The Smiths &middot; The Cure &middot; Joy Division &middot; Oasis &middot; Stone Roses</p>
 </div>
-<div class="scroll-ind">&#9661;</div>
+<div class="scroll-ind" aria-hidden="true">&#9661;</div>
 </section>
 
 <section class="featured" id="featured">
 <div class="featured-bg" style="background-image:url('images/losing-your-way.jpeg')"></div>
 <div class="featured-sub fi">Featured Track</div>
-<img src="images/losing-your-way.jpeg" alt="Losing Your Way cover" class="featured-cover fi">
-<div class="featured-title fi">Losing Your Way</div>
+<img src="images/losing-your-way.jpeg" alt="Losing Your Way cover" class="featured-cover fi" decoding="async" width="220" height="220">
+<h2 class="featured-title fi">Losing Your Way</h2>
 <p class="featured-desc fi">It's about how the growing divide in our society can even tear a relationship apart when one partner drifts off into a world the other can't follow - losing your way in every sense</p>
 <div class="featured-links fi">
-<a href="https://music.apple.com/de/album/losing-your-way-single/1611886869" target="_blank" rel="noopener" class="featured-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a>
-<a href="https://open.spotify.com/intl-de/track/70ZNMwPRtuVJSyyCDwQK4v?si=3faa51ec9ef2444f" target="_blank" rel="noopener" class="featured-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a>
+<a href="https://music.apple.com/de/album/losing-your-way-single/1611886869" target="_blank" rel="noopener" class="featured-icon apple" aria-label="Losing Your Way on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a>
+<a href="https://open.spotify.com/intl-de/track/70ZNMwPRtuVJSyyCDwQK4v" target="_blank" rel="noopener" class="featured-icon spotify" aria-label="Losing Your Way on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a>
 </div>
 </section>
 
@@ -278,18 +507,18 @@ footer a:hover{color:var(--red)}
 <p class="about-text fi">Royal Target also stands for <strong>photography</strong> &mdash; capturing moments, textures, and stories from travels and everyday life. From retro airline memorabilia to Route 66 gas pumps, from Munich streets to the open road.</p>
 <div class="gallery fi">
 <div class="gallery-track">
-<img src="images/gallery-rickenbacker.JPG" alt="Rickenbacker bass and Telecaster with Marshall amp">
-<img src="images/gallery-telecaster.jpeg" alt="Fender Telecaster close-up psychedelic">
-<img src="images/gallery-plectrum.jpeg" alt="Roundel plectrum on Telecaster fretboard">
-<img src="images/gallery-rickenbacker2.jpeg" alt="Rickenbacker bass with Orange amp">
-<img src="images/gallery-studio.jpeg" alt="Royal Target basement studio with Logic Pro">
-<img src="images/gallery-collage.jpg" alt="Royal Target gear collage">
-<img src="images/gallery-rickenbacker.JPG" alt="Rickenbacker bass and Telecaster with Marshall amp">
-<img src="images/gallery-telecaster.jpeg" alt="Fender Telecaster close-up psychedelic">
-<img src="images/gallery-plectrum.jpeg" alt="Roundel plectrum on Telecaster fretboard">
-<img src="images/gallery-rickenbacker2.jpeg" alt="Rickenbacker bass with Orange amp">
-<img src="images/gallery-studio.jpeg" alt="Royal Target basement studio with Logic Pro">
-<img src="images/gallery-collage.jpg" alt="Royal Target gear collage">
+<img src="images/gallery-rickenbacker.JPG" alt="Rickenbacker bass and Telecaster with Marshall amp" decoding="async">
+<img src="images/gallery-telecaster.jpeg" alt="Fender Telecaster close-up psychedelic" decoding="async">
+<img src="images/gallery-plectrum.jpeg" alt="Roundel plectrum on Telecaster fretboard" decoding="async">
+<img src="images/gallery-rickenbacker2.jpeg" alt="Rickenbacker bass with Orange amp" decoding="async">
+<img src="images/gallery-studio.jpeg" alt="Royal Target basement studio with Logic Pro" decoding="async">
+<img src="images/gallery-collage.jpg" alt="Royal Target gear collage" decoding="async">
+<img src="images/gallery-rickenbacker.JPG" alt="" aria-hidden="true" decoding="async">
+<img src="images/gallery-telecaster.jpeg" alt="" aria-hidden="true" decoding="async">
+<img src="images/gallery-plectrum.jpeg" alt="" aria-hidden="true" decoding="async">
+<img src="images/gallery-rickenbacker2.jpeg" alt="" aria-hidden="true" decoding="async">
+<img src="images/gallery-studio.jpeg" alt="" aria-hidden="true" decoding="async">
+<img src="images/gallery-collage.jpg" alt="" aria-hidden="true" decoding="async">
 </div>
 </div>
 </div>
@@ -299,64 +528,64 @@ footer a:hover{color:var(--red)}
 <h2 class="st fi">Music</h2>
 <div class="sd fi"></div>
 <div class="sg">
-<div class="sc fi"><img src="images/fear-to-fail.jpeg" alt="Fear to Fail cover" class="sc-cover"><div class="sc-info"><div class="sy">2023</div><div class="sn">Fear to Fail</div><div class="sde">The latest single - Goodbye my Friend</div><div class="sc-links"><a href="https://music.apple.com/de/album/fear-to-fail-single/1662076701" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/intl-de/track/2wJzEpzM0EdKCea0LcOXzv" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div></div></div>
-<div class="sc fi"><img src="images/losing-your-way.jpeg" alt="Losing Your Way cover" class="sc-cover"><div class="sc-info"><div class="sy">2022</div><div class="sn">Losing Your Way</div><div class="sde">It’s about how the growing divide in our society can even tear a relationship apart when one partner drifts off into a world the other can’t follow — losing your way in every sense</div><div class="sc-links"><a href="https://music.apple.com/de/album/losing-your-way-single/1611886869" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/intl-de/track/70ZNMwPRtuVJSyyCDwQK4v" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div></div></div>
-<div class="sc fi"><img src="images/im-only-sleeping.jpeg" alt="I'm Only Sleeping cover" class="sc-cover"><div class="sc-info"><div class="sy">2021</div><div class="sn">I'm Only Sleeping</div><div class="sde">A nod to the classics</div><div class="sc-links"><a href="https://music.apple.com/de/album/im-only-sleeping-single/1599174465" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/intl-de/track/14V2cl5MlVf2MtaKZha6rs" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div></div></div>
-<div class="sc fi"><img src="images/suddenly.jpeg" alt="Suddenly cover" class="sc-cover"><div class="sc-info"><div class="sy">2021</div><div class="sn">Suddenly</div><div class="sde">Discovering love, carried by a Peter Hook bassline</div><div class="sc-links"><a href="https://music.apple.com/de/album/suddenly-single/1586760128" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/intl-de/track/5UKu2T9UwXEkRb76rKelEC" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div></div></div>
-<div class="sc fi"><img src="images/the-ocean.jpeg" alt="The Ocean cover" class="sc-cover"><div class="sc-info"><div class="sy">2021</div><div class="sn">The Ocean</div><div class="sde">80s basslines and atmosphere - it's about sinking into a deep, black sea - a metaphor for emotional overload, pain, and isolation. There’s help somewhere above, but the calls go unheard, so you keep sinking, pulled deeper into the dark</div><div class="sc-links"><a href="https://music.apple.com/de/album/the-ocean-single/1566772805" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/intl-de/track/5zeMnXrvnJH6cVLtexR74S" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div></div></div>
-<div class="sc fi"><img src="images/sitting-alone.jpeg" alt="Sitting Alone cover" class="sc-cover"><div class="sc-info"><div class="sy">2020</div><div class="sn">Sitting Alone</div><div class="sde">A MANC cover — lockdown loneliness</div><div class="sc-links"><a href="https://music.apple.com/de/album/sitting-alone/1512653087?i=1512653102" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/intl-de/track/0M1gB3wefnB7V90vvSaTgs" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div></div></div>
-<div class="sc fi"><img src="images/what-do-i-know.jpeg" alt="What Do I Know cover" class="sc-cover"><div class="sc-info"><div class="sy">2020</div><div class="sn">What Do I Know</div><div class="sde">Anti-Trump anthem featuring D.T. himself</div><div class="sc-links"><a href="https://music.apple.com/de/album/what-do-i-know/1536926392?i=1536926394" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/intl-de/track/7meYe4IOh9Kpe6Z3KoYS8s" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div></div></div>
-<div class="sc fi"><img src="images/my-love-for-me.jpeg" alt="My Love for Me cover" class="sc-cover"><div class="sc-info"><div class="sy">2020</div><div class="sn">My Love for Me</div><div class="sde">A song about self-love and vanity</div><div class="sc-links"><a href="https://music.apple.com/de/album/my-love-for-me/1516061406?i=1516061434" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/intl-de/track/7EMklFrCY6e67Z6c0zrFC8" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div></div></div>
-<div class="sc fi"><img src="images/leave-her.jpeg" alt="Leave Her cover" class="sc-cover"><div class="sc-info"><div class="sy">2020</div><div class="sn">Leave Her</div><div class="sde">Dark thoughts that won't let go</div><div class="sc-links"><a href="https://music.apple.com/de/album/leave-her/1499310869?i=1499310870" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/intl-de/track/4sfMD1L9R6qERRCyvgrixG" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div></div></div>
-<div class="sc fi"><img src="images/see-the-sun.jpeg" alt="See the Sun cover" class="sc-cover"><div class="sc-info"><div class="sy">2020</div><div class="sn">See the Sun</div><div class="sde">Written during the tense days around the Capitol attack, this song captures the feeling that society is shifting in ways that are hard to handle — and the hope that you can rise above it when you’ve got someone to fly with</div><div class="sc-links"><a href="https://music.apple.com/de/album/see-the-sun-single/1543669299" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/intl-de/track/5LsAx36mmt5KdA0uS0cYrK" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div></div></div>
-<div class="sc fi"><img src="images/come-and-see-me.jpeg" alt="Come and See Me cover" class="sc-cover"><div class="sc-info"><div class="sy">2020</div><div class="sn">Come and See Me</div><div class="sde">An invitation</div><div class="sc-links"><a href="https://music.apple.com/de/album/come-and-see-me/1529236008?i=1529236015" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/intl-de/track/1C5swvZeU9D94aTAhvFKCY" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div></div></div>
-<div class="sc fi"><img src="images/little-world.jpeg" alt="Little World cover" class="sc-cover"><div class="sc-info"><div class="sy">2020</div><div class="sn">Little World</div><div class="sde">A pilot's small world in Manchester</div><div class="sc-links"><a href="https://music.apple.com/de/album/little-world/1536926246?i=1536926255" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/intl-de/track/2NaZx0rTkGSfPeVNUYKzAy" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div></div></div>
-<div class="sc fi"><img src="images/brickheads.jpeg" alt="Brickheads cover" class="sc-cover"><div class="sc-info"><div class="sy">2020</div><div class="sn">Brickheads</div><div class="sde">Against ignorance</div><div class="sc-links"><a href="https://music.apple.com/de/album/brickheads/1480333652?i=1480333657" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/intl-de/track/0Cyq6gTpqQzj3a0Vy22mXU" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div></div></div>
-<div class="sc fi"><img src="images/by-my-side.jpeg" alt="By My Side cover" class="sc-cover"><div class="sc-info"><div class="sy">2019</div><div class="sn">By My Side</div><div class="sde">Written after the loss of my father</div><div class="sc-links"><a href="https://music.apple.com/de/album/by-my-side/1489806133?i=1489806136" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/intl-de/track/13JivgNXmKpDtef489uHLT" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div></div></div>
-<div class="sc fi"><img src="images/my-girl.jpeg" alt="My Girl cover" class="sc-cover"><div class="sc-info"><div class="sy">2019</div><div class="sn">My Girl</div><div class="sde">A love song about a difficult girl</div><div class="sc-links"><a href="https://music.apple.com/de/album/my-girl/1479808822?i=1479808823" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/intl-de/track/0blcGE9qEe4zYuORi9Cbtf" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div></div></div>
-<div class="sc fi"><img src="images/get-out-of-my-mind.jpeg" alt="Get Out of My Mind cover" class="sc-cover"><div class="sc-info"><div class="sy">2019</div><div class="sn">Get Out of My Mind</div><div class="sde">About the hatred between brothers</div><div class="sc-links"><a href="https://music.apple.com/de/album/get-out-of-my-mind/1481680749?i=1481680750" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/intl-de/track/41LUnGLmN3WFCxS3ZJQa0U" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div></div></div>
+<div class="sc fi" id="fear-to-fail"><img src="images/fear-to-fail.jpeg" alt="Fear to Fail cover" class="sc-cover" loading="lazy" decoding="async" width="800" height="800"><div class="sc-info"><div class="sy">2023</div><h3 class="sn">Fear to Fail</h3><div class="sde">The latest single - Goodbye my Friend</div><div class="sc-links"><a href="https://music.apple.com/de/album/fear-to-fail-single/1662076701" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Fear to Fail on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/intl-de/track/2wJzEpzM0EdKCea0LcOXzv" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Fear to Fail on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div></div></div>
+<div class="sc fi" id="losing-your-way"><img src="images/losing-your-way.jpeg" alt="Losing Your Way cover" class="sc-cover" loading="lazy" decoding="async" width="800" height="800"><div class="sc-info"><div class="sy">2022</div><h3 class="sn">Losing Your Way</h3><div class="sde">It’s about how the growing divide in our society can even tear a relationship apart when one partner drifts off into a world the other can’t follow — losing your way in every sense</div><div class="sc-links"><a href="https://music.apple.com/de/album/losing-your-way-single/1611886869" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Losing Your Way on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/intl-de/track/70ZNMwPRtuVJSyyCDwQK4v" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Losing Your Way on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div></div></div>
+<div class="sc fi" id="im-only-sleeping"><img src="images/im-only-sleeping.jpeg" alt="I'm Only Sleeping cover" class="sc-cover" loading="lazy" decoding="async" width="800" height="800"><div class="sc-info"><div class="sy">2021</div><h3 class="sn">I'm Only Sleeping</h3><div class="sde">A nod to the classics</div><div class="sc-links"><a href="https://music.apple.com/de/album/im-only-sleeping-single/1599174465" target="_blank" rel="noopener" class="sc-icon apple" aria-label="I'm Only Sleeping on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/intl-de/track/14V2cl5MlVf2MtaKZha6rs" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="I'm Only Sleeping on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div></div></div>
+<div class="sc fi" id="suddenly"><img src="images/suddenly.jpeg" alt="Suddenly cover" class="sc-cover" loading="lazy" decoding="async" width="800" height="800"><div class="sc-info"><div class="sy">2021</div><h3 class="sn">Suddenly</h3><div class="sde">Discovering love, carried by a Peter Hook bassline</div><div class="sc-links"><a href="https://music.apple.com/de/album/suddenly-single/1586760128" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Suddenly on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/intl-de/track/5UKu2T9UwXEkRb76rKelEC" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Suddenly on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div></div></div>
+<div class="sc fi" id="the-ocean"><img src="images/the-ocean.jpeg" alt="The Ocean cover" class="sc-cover" loading="lazy" decoding="async" width="800" height="800"><div class="sc-info"><div class="sy">2021</div><h3 class="sn">The Ocean</h3><div class="sde">80s basslines and atmosphere - it's about sinking into a deep, black sea - a metaphor for emotional overload, pain, and isolation. There’s help somewhere above, but the calls go unheard, so you keep sinking, pulled deeper into the dark</div><div class="sc-links"><a href="https://music.apple.com/de/album/the-ocean-single/1566772805" target="_blank" rel="noopener" class="sc-icon apple" aria-label="The Ocean on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/intl-de/track/5zeMnXrvnJH6cVLtexR74S" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="The Ocean on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div></div></div>
+<div class="sc fi" id="sitting-alone"><img src="images/sitting-alone.jpeg" alt="Sitting Alone cover" class="sc-cover" loading="lazy" decoding="async" width="800" height="800"><div class="sc-info"><div class="sy">2020</div><h3 class="sn">Sitting Alone</h3><div class="sde">A MANC cover — lockdown loneliness</div><div class="sc-links"><a href="https://music.apple.com/de/album/sitting-alone/1512653087?i=1512653102" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Sitting Alone on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/intl-de/track/0M1gB3wefnB7V90vvSaTgs" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Sitting Alone on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div></div></div>
+<div class="sc fi" id="what-do-i-know"><img src="images/what-do-i-know.jpeg" alt="What Do I Know cover" class="sc-cover" loading="lazy" decoding="async" width="800" height="800"><div class="sc-info"><div class="sy">2020</div><h3 class="sn">What Do I Know</h3><div class="sde">Anti-Trump anthem featuring D.T. himself</div><div class="sc-links"><a href="https://music.apple.com/de/album/what-do-i-know/1536926392?i=1536926394" target="_blank" rel="noopener" class="sc-icon apple" aria-label="What Do I Know on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/intl-de/track/7meYe4IOh9Kpe6Z3KoYS8s" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="What Do I Know on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div></div></div>
+<div class="sc fi" id="my-love-for-me"><img src="images/my-love-for-me.jpeg" alt="My Love for Me cover" class="sc-cover" loading="lazy" decoding="async" width="800" height="800"><div class="sc-info"><div class="sy">2020</div><h3 class="sn">My Love for Me</h3><div class="sde">A song about self-love and vanity</div><div class="sc-links"><a href="https://music.apple.com/de/album/my-love-for-me/1516061406?i=1516061434" target="_blank" rel="noopener" class="sc-icon apple" aria-label="My Love for Me on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/intl-de/track/7EMklFrCY6e67Z6c0zrFC8" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="My Love for Me on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div></div></div>
+<div class="sc fi" id="leave-her"><img src="images/leave-her.jpeg" alt="Leave Her cover" class="sc-cover" loading="lazy" decoding="async" width="800" height="800"><div class="sc-info"><div class="sy">2020</div><h3 class="sn">Leave Her</h3><div class="sde">Dark thoughts that won't let go</div><div class="sc-links"><a href="https://music.apple.com/de/album/leave-her/1499310869?i=1499310870" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Leave Her on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/intl-de/track/4sfMD1L9R6qERRCyvgrixG" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Leave Her on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div></div></div>
+<div class="sc fi" id="see-the-sun"><img src="images/see-the-sun.jpeg" alt="See the Sun cover" class="sc-cover" loading="lazy" decoding="async" width="800" height="800"><div class="sc-info"><div class="sy">2020</div><h3 class="sn">See the Sun</h3><div class="sde">Written during the tense days around the Capitol attack, this song captures the feeling that society is shifting in ways that are hard to handle — and the hope that you can rise above it when you’ve got someone to fly with</div><div class="sc-links"><a href="https://music.apple.com/de/album/see-the-sun-single/1543669299" target="_blank" rel="noopener" class="sc-icon apple" aria-label="See the Sun on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/intl-de/track/5LsAx36mmt5KdA0uS0cYrK" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="See the Sun on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div></div></div>
+<div class="sc fi" id="come-and-see-me"><img src="images/come-and-see-me.jpeg" alt="Come and See Me cover" class="sc-cover" loading="lazy" decoding="async" width="800" height="800"><div class="sc-info"><div class="sy">2020</div><h3 class="sn">Come and See Me</h3><div class="sde">An invitation</div><div class="sc-links"><a href="https://music.apple.com/de/album/come-and-see-me/1529236008?i=1529236015" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Come and See Me on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/intl-de/track/1C5swvZeU9D94aTAhvFKCY" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Come and See Me on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div></div></div>
+<div class="sc fi" id="little-world"><img src="images/little-world.jpeg" alt="Little World cover" class="sc-cover" loading="lazy" decoding="async" width="800" height="800"><div class="sc-info"><div class="sy">2020</div><h3 class="sn">Little World</h3><div class="sde">A pilot's small world in Manchester</div><div class="sc-links"><a href="https://music.apple.com/de/album/little-world/1536926246?i=1536926255" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Little World on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/intl-de/track/2NaZx0rTkGSfPeVNUYKzAy" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Little World on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div></div></div>
+<div class="sc fi" id="brickheads"><img src="images/brickheads.jpeg" alt="Brickheads cover" class="sc-cover" loading="lazy" decoding="async" width="800" height="800"><div class="sc-info"><div class="sy">2020</div><h3 class="sn">Brickheads</h3><div class="sde">Against ignorance</div><div class="sc-links"><a href="https://music.apple.com/de/album/brickheads/1480333652?i=1480333657" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Brickheads on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/intl-de/track/0Cyq6gTpqQzj3a0Vy22mXU" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Brickheads on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div></div></div>
+<div class="sc fi" id="by-my-side"><img src="images/by-my-side.jpeg" alt="By My Side cover" class="sc-cover" loading="lazy" decoding="async" width="800" height="800"><div class="sc-info"><div class="sy">2019</div><h3 class="sn">By My Side</h3><div class="sde">Written after the loss of my father</div><div class="sc-links"><a href="https://music.apple.com/de/album/by-my-side/1489806133?i=1489806136" target="_blank" rel="noopener" class="sc-icon apple" aria-label="By My Side on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/intl-de/track/13JivgNXmKpDtef489uHLT" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="By My Side on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div></div></div>
+<div class="sc fi" id="my-girl"><img src="images/my-girl.jpeg" alt="My Girl cover" class="sc-cover" loading="lazy" decoding="async" width="800" height="800"><div class="sc-info"><div class="sy">2019</div><h3 class="sn">My Girl</h3><div class="sde">A love song about a difficult girl</div><div class="sc-links"><a href="https://music.apple.com/de/album/my-girl/1479808822?i=1479808823" target="_blank" rel="noopener" class="sc-icon apple" aria-label="My Girl on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/intl-de/track/0blcGE9qEe4zYuORi9Cbtf" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="My Girl on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div></div></div>
+<div class="sc fi" id="get-out-of-my-mind"><img src="images/get-out-of-my-mind.jpeg" alt="Get Out of My Mind cover" class="sc-cover" loading="lazy" decoding="async" width="800" height="800"><div class="sc-info"><div class="sy">2019</div><h3 class="sn">Get Out of My Mind</h3><div class="sde">About the hatred between brothers</div><div class="sc-links"><a href="https://music.apple.com/de/album/get-out-of-my-mind/1481680749?i=1481680750" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Get Out of My Mind on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/intl-de/track/41LUnGLmN3WFCxS3ZJQa0U" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Get Out of My Mind on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div></div></div>
 </div>
-<div class="album-card fi">
+<div class="album-card fi" id="rough-mix">
 <div class="album-link">
-<img src="images/rough-mix.jpg" alt="Rough Mix album cover" class="album-cover">
+<img src="images/rough-mix.jpg" alt="Rough Mix album cover" class="album-cover" loading="lazy" decoding="async" width="800" height="800">
 <div class="album-info">
 <div class="sy">2019 &middot; Album &middot; 11 Tracks</div>
-<div class="album-title">Rough Mix</div>
+<h3 class="album-title">Rough Mix</h3>
 <div class="sde">The early recordings. Hey Now, Ghost, Heavenly Treasure, Let the Story Begin, Digital Friend, Lost My Mind, Perfect Match, Wishes, What Would You Do, So Hard, My Day.</div>
-<div class="sc-links"><a href="https://music.apple.com/de/album/rough-mix/1476130735" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a><a href="https://open.spotify.com/album/5fKsojur9c8gw00XVvQdI9" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div>
+<div class="sc-links"><a href="https://music.apple.com/de/album/rough-mix/1476130735" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Rough Mix on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a><a href="https://open.spotify.com/album/5fKsojur9c8gw00XVvQdI9" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Rough Mix on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a></div>
 </div>
 </div>
 </div>
 <div class="playlist-heading fi">Playlists</div>
 <div class="sg">
 <div class="sc fi">
-<svg viewBox="0 0 280 280" class="sc-cover" style="background:var(--deep-navy)"><circle cx="140" cy="140" r="120" fill="#0a1444"/><circle cx="140" cy="140" r="75" fill="#faf7f2"/><circle cx="140" cy="140" r="42" fill="#e02020"/></svg>
+<svg viewBox="0 0 280 280" class="sc-cover" style="background:var(--deep-navy)" aria-hidden="true"><circle cx="140" cy="140" r="120" fill="#0a1444"/><circle cx="140" cy="140" r="75" fill="#faf7f2"/><circle cx="140" cy="140" r="42" fill="#e02020"/></svg>
 <div class="sc-info">
 <div class="sy">Playlist</div>
-<div class="sn">Indie Mixtape Royal Target #20</div>
+<h3 class="sn">Indie Mixtape Royal Target #20</h3>
 <div class="sde">A curated mix of indie gems</div>
 <div class="sc-links">
-<a href="https://music.apple.com/de/playlist/indie-mixtape-royal-target-20/pl.u-5jYr1sbk3A0" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a>
+<a href="https://music.apple.com/de/playlist/indie-mixtape-royal-target-20/pl.u-5jYr1sbk3A0" target="_blank" rel="noopener" class="sc-icon apple" aria-label="Indie Mixtape #20 on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a>
 </div>
 </div>
 </div>
 <div class="sc fi">
-<svg viewBox="0 0 280 280" class="sc-cover" style="background:var(--deep-navy)"><circle cx="140" cy="140" r="120" fill="#0a1444"/><circle cx="140" cy="140" r="75" fill="#faf7f2"/><circle cx="140" cy="140" r="42" fill="#e02020"/></svg>
+<svg viewBox="0 0 280 280" class="sc-cover" style="background:var(--deep-navy)" aria-hidden="true"><circle cx="140" cy="140" r="120" fill="#0a1444"/><circle cx="140" cy="140" r="75" fill="#faf7f2"/><circle cx="140" cy="140" r="42" fill="#e02020"/></svg>
 <div class="sc-info">
 <div class="sy">Playlist</div>
-<div class="sn">Indie Mixtape Royal Target #19</div>
+<h3 class="sn">Indie Mixtape Royal Target #19</h3>
 <div class="sde">A curated mix of indie gems</div>
 <div class="sc-links">
-<a href="https://open.spotify.com/playlist/3VP81WpeYW2BN2JzfkrOFy" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a>
+<a href="https://open.spotify.com/playlist/3VP81WpeYW2BN2JzfkrOFy" target="_blank" rel="noopener" class="sc-icon spotify" aria-label="Indie Mixtape #19 on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a>
 </div>
 </div>
 </div>
 </div>
 <div class="ml fi">
-<a href="https://music.apple.com/de/artist/royal-target/1476131156" target="_blank" rel="noopener" class="mlk c-apple" aria-label="Apple Music"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"/></svg></a>
-<a href="https://open.spotify.com/artist/3mjuUgZMPurmTgMnklN2g3" target="_blank" rel="noopener" class="mlk c-spotify" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a>
-<a href="https://royaltarget.bandcamp.com" target="_blank" rel="noopener" class="mlk c-bandcamp" aria-label="Bandcamp"><svg viewBox="0 0 24 24"><path d="M0 18.75l7.437-13.5H24l-7.438 13.5z"/></svg></a>
-<a href="https://soundcloud.com/smiths1967" target="_blank" rel="noopener" class="mlk c-soundcloud" aria-label="SoundCloud"><svg viewBox="0 0 26 18"><rect x="0" y="11" width="1.3" height="5.5" rx=".65"/><rect x="2.2" y="9" width="1.3" height="7.5" rx=".65"/><rect x="4.4" y="6" width="1.3" height="10.5" rx=".65"/><rect x="6.6" y="3.5" width="1.3" height="13" rx=".65"/><rect x="8.8" y="1.5" width="1.3" height="15" rx=".65"/><rect x="11" y="3.5" width="1.3" height="13" rx=".65"/><rect x="13.2" y="5.5" width="1.3" height="11" rx=".65"/><path d="M15 16.5h7.5a4 4 0 000-8c-.35 0-.7.04-1 .12A5.5 5.5 0 0016 3.5c-.6 0-1.2.1-1.7.28V16.5z"/></svg></a>
+<a href="https://music.apple.com/de/artist/royal-target/1476131156" target="_blank" rel="noopener" class="mlk c-apple" aria-label="Royal Target on Apple Music"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-apple"/></svg></a>
+<a href="https://open.spotify.com/artist/3mjuUgZMPurmTgMnklN2g3" target="_blank" rel="noopener" class="mlk c-spotify" aria-label="Royal Target on Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spotify"/></svg></a>
+<a href="https://royaltarget.bandcamp.com" target="_blank" rel="noopener" class="mlk c-bandcamp" aria-label="Royal Target on Bandcamp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M0 18.75l7.437-13.5H24l-7.438 13.5z"/></svg></a>
+<a href="https://soundcloud.com/smiths1967" target="_blank" rel="noopener" class="mlk c-soundcloud" aria-label="Royal Target on SoundCloud"><svg viewBox="0 0 26 18" aria-hidden="true"><rect x="0" y="11" width="1.3" height="5.5" rx=".65"/><rect x="2.2" y="9" width="1.3" height="7.5" rx=".65"/><rect x="4.4" y="6" width="1.3" height="10.5" rx=".65"/><rect x="6.6" y="3.5" width="1.3" height="13" rx=".65"/><rect x="8.8" y="1.5" width="1.3" height="15" rx=".65"/><rect x="11" y="3.5" width="1.3" height="13" rx=".65"/><rect x="13.2" y="5.5" width="1.3" height="11" rx=".65"/><path d="M15 16.5h7.5a4 4 0 000-8c-.35 0-.7.04-1 .12A5.5 5.5 0 0016 3.5c-.6 0-1.2.1-1.7.28V16.5z"/></svg></a>
 </div>
 </section>
 
@@ -367,29 +596,29 @@ footer a:hover{color:var(--red)}
 <p class="wip-sub fi">A peek into what's brewing in the basement</p>
 <div class="sticker-board">
 
-<div class="sticker fi" style="left:2%;top:20px;width:220px;height:220px;transform:rotate(-4deg)" onclick="openWipPlayer('Look in the Mirror','audio','wip/wip-mirror.mp3','lyrics-mirror')">
-<img src="images/wip-mirror.jpeg" alt="Look in the Mirror">
+<div class="sticker fi" style="left:2%;top:20px;width:220px;height:220px;transform:rotate(-4deg)" role="button" tabindex="0" aria-label="Play Look in the Mirror (demo)" onclick="openWipPlayer('Look in the Mirror','audio','wip/wip-mirror.mp3','lyrics-mirror')">
+<img src="images/wip-mirror.jpeg" alt="Look in the Mirror" loading="lazy" decoding="async">
 <div class="sticker-play">&#9654;</div>
 <div class="sticker-type">MP3</div>
 <div class="sticker-label">Look in the Mirror</div>
 </div>
 
-<div class="sticker fi" style="left:25%;top:60px;width:200px;height:200px;transform:rotate(3deg)" onclick="openWipPlayer('Contemplating','audio','wip/wip-contemplating.mp3','lyrics-contemplating')">
-<img src="images/wip-contemplating.jpeg" alt="Contemplating">
+<div class="sticker fi" style="left:25%;top:60px;width:200px;height:200px;transform:rotate(3deg)" role="button" tabindex="0" aria-label="Play Contemplating (demo)" onclick="openWipPlayer('Contemplating','audio','wip/wip-contemplating.mp3','lyrics-contemplating')">
+<img src="images/wip-contemplating.jpeg" alt="Contemplating" loading="lazy" decoding="async">
 <div class="sticker-play">&#9654;</div>
 <div class="sticker-type">MP3</div>
 <div class="sticker-label">Contemplating</div>
 </div>
 
-<div class="sticker contain fi" style="left:48%;top:10px;width:240px;height:180px;transform:rotate(-2deg)" onclick="openWipPlayer('Empty Streets','video','wip/wip-emptystreets.mp4')">
-<img src="images/wip-emptystreets.jpeg" alt="Empty Streets">
+<div class="sticker contain fi" style="left:48%;top:10px;width:240px;height:180px;transform:rotate(-2deg)" role="button" tabindex="0" aria-label="Play Empty Streets (video)" onclick="openWipPlayer('Empty Streets','video','wip/wip-emptystreets.mp4')">
+<img src="images/wip-emptystreets.jpeg" alt="Empty Streets" loading="lazy" decoding="async">
 <div class="sticker-play">&#9654;</div>
 <div class="sticker-type">Video</div>
 <div class="sticker-label">Empty Streets</div>
 </div>
 
-<div class="sticker contain fi" style="left:72%;top:50px;width:190px;height:190px;transform:rotate(5deg)" onclick="openWipPlayer('Basement Jam','video','wip/wip-jammen.mp4')">
-<img src="images/wip-jammen.jpeg" alt="Basement Jam">
+<div class="sticker contain fi" style="left:72%;top:50px;width:190px;height:190px;transform:rotate(5deg)" role="button" tabindex="0" aria-label="Play Basement Jam (video)" onclick="openWipPlayer('Basement Jam','video','wip/wip-jammen.mp4')">
+<img src="images/wip-jammen.jpeg" alt="Basement Jam" loading="lazy" decoding="async">
 <div class="sticker-play">&#9654;</div>
 <div class="sticker-type">Video</div>
 <div class="sticker-label">Basement Jam</div>
@@ -460,8 +689,8 @@ footer a:hover{color:var(--red)}
 <p>and clap yours</p>
 </div>
 
-<div class="wip-player-overlay" id="wipPlayer">
-<button class="wip-player-close" onclick="closeWipPlayer()">&times;</button>
+<div class="wip-player-overlay" id="wipPlayer" role="dialog" aria-modal="true" aria-labelledby="wipPlayerTitle">
+<button class="wip-player-close" onclick="closeWipPlayer()" aria-label="Close player">&times;</button>
 <div class="wip-player-title" id="wipPlayerTitle"></div>
 <div class="wip-player-content" id="wipPlayerContent"></div>
 </div>
@@ -472,7 +701,7 @@ footer a:hover{color:var(--red)}
 <div class="fullsec-bg fade-out" id="photoBg2" style="background-image:url('images/explore-photo-2.jpeg')"></div>
 <h2 class="st fi">Photography</h2>
 <div class="sd fi"></div>
-<div class="fullsec-icon fi"><a href="https://www.instagram.com/royal.target/" target="_blank" rel="noopener" class="c-instagram" aria-label="View on Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a></div>
+<div class="fullsec-icon fi"><a href="https://www.instagram.com/royal.target/" target="_blank" rel="noopener" class="c-instagram" aria-label="View on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a></div>
 <p class="fullsec-text fi">Street scenes, retro finds, travel moments, and the beauty in everyday details. UK seaside towns, Route 66 motels, and everywhere in between.</p>
 </section>
 
@@ -480,7 +709,7 @@ footer a:hover{color:var(--red)}
 <div class="fullsec-bg" style="background-image:url('images/explore-merch-new.jpeg')"></div>
 <h2 class="st fi">Merch Shop</h2>
 <div class="sd fi"></div>
-<div class="fullsec-icon fi"><a href="https://royaltarget.redbubble.com" target="_blank" rel="noopener" class="c-redbubble" aria-label="Visit Redbubble Store"><svg viewBox="0 0 32 32"><path d="M22.177 21.766h-4.266c-0.234 0-0.427-0.193-0.427-0.427v-10.708c0-0.234 0.193-0.427 0.427-0.427h3.953c2.969 0 3.594 1.75 3.594 3.214 0 0.849-0.224 1.521-0.672 2.016 1.089 0.448 1.672 1.458 1.672 2.922 0 2.135-1.599 3.411-4.281 3.411zM15.984 21.766h-8.859c-0.234 0-0.427-0.193-0.427-0.427v-10.708c0-0.234 0.193-0.427 0.427-0.427h4.141c2.583 0 4.125 1.391 4.125 3.724 0 1.552-0.776 2.771-2.036 3.266l2.948 3.859c0.24 0.276 0.047 0.708-0.318 0.714zM16 0c-8.839 0-16 7.161-16 16s7.161 16 16 16c8.839 0 16-7.161 16-16s-7.161-16-16-16z"/></svg></a></div>
+<div class="fullsec-icon fi"><a href="https://royaltarget.redbubble.com" target="_blank" rel="noopener" class="c-redbubble" aria-label="Visit Redbubble Store"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M22.177 21.766h-4.266c-0.234 0-0.427-0.193-0.427-0.427v-10.708c0-0.234 0.193-0.427 0.427-0.427h3.953c2.969 0 3.594 1.75 3.594 3.214 0 0.849-0.224 1.521-0.672 2.016 1.089 0.448 1.672 1.458 1.672 2.922 0 2.135-1.599 3.411-4.281 3.411zM15.984 21.766h-8.859c-0.234 0-0.427-0.193-0.427-0.427v-10.708c0-0.234 0.193-0.427 0.427-0.427h4.141c2.583 0 4.125 1.391 4.125 3.724 0 1.552-0.776 2.771-2.036 3.266l2.948 3.859c0.24 0.276 0.047 0.708-0.318 0.714zM16 0c-8.839 0-16 7.161-16 16s7.161 16 16 16c8.839 0 16-7.161 16-16s-7.161-16-16-16z"/></svg></a></div>
 <p class="fullsec-text fi">T-shirts, stickers, posters, mugs and more. Retro airline art, Route 66, street photography, and crypto designs — all available on Redbubble.</p>
 </section>
 
@@ -510,44 +739,64 @@ footer a:hover{color:var(--red)}
 <cite>Beat The Delete</cite><span class="press-song">on Sitting Alone</span>
 </div>
 </div>
+<div class="epk fi" id="press-kit">
+<h3 class="playlist-heading">Press Kit</h3>
+<div class="epk-grid">
+<div>
+<p class="epk-bio" id="epkBio">Royal Target is the Munich-based indie pop solo project of Andr&eacute; Lange. Written on the sofa with a Fender Telecaster and produced in a basement studio with Logic Pro X, the songs draw on The Smiths, The Cure, Joy Division and New Order &mdash; jangling guitars, Peter Hook-style basslines and lyrics about love, loss and a society drifting apart. Since 2019 Royal Target has released 16 singles and the album <em>Rough Mix</em>, regularly featured on jangle-pop blogs like Beat The Delete.</p>
+<button type="button" class="btn-line" id="copyBio">Copy bio</button>
+</div>
+<ul class="epk-facts">
+<li><b>Genre</b>Indie Pop &middot; Jangle Pop &middot; Post-Punk</li>
+<li><b>Based in</b>Munich, Germany</li>
+<li><b>Releases</b>16 singles + album <em>Rough Mix</em> (2019&ndash;2023)</li>
+<li><b>Listen</b><a href="https://open.spotify.com/artist/3mjuUgZMPurmTgMnklN2g3" target="_blank" rel="noopener">Spotify</a> &middot; <a href="https://music.apple.com/de/artist/royal-target/1476131156" target="_blank" rel="noopener">Apple Music</a> &middot; <a href="https://royaltarget.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a></li>
+<li><b>Press &amp; booking</b><a href="mailto:info@royaltarget.de?subject=Press%20%2F%20Booking%20Royal%20Target">info@royaltarget.de</a> &mdash; hi-res photos on request</li>
+</ul>
+</div>
+</div>
 </section>
 
 <section class="connect" id="connect">
 <h2 class="st fi">Connect</h2>
 <div class="sd fi"></div>
 <div class="socg fi">
-<a href="https://www.instagram.com/royal.target/" target="_blank" rel="noopener" class="sl c-instagram" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
-<a href="https://www.facebook.com/" target="_blank" rel="noopener" class="sl c-facebook" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
-<a href="https://github.com/RoyalTarget/royal-target-song-primer" target="_blank" rel="noopener" class="sl c-github" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
-<a href="https://www.jango.com/music/Royal+Target" target="_blank" rel="noopener" class="sl c-jango" aria-label="Jango Radio"><img src="images/icon-jango.png" alt="Jango Radio" style="width:36px;height:36px;border-radius:8px"></a>
-<a href="https://www.youtube.com/@royaltarget7388" target="_blank" rel="noopener" class="sl c-youtube" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.546 12 3.546 12 3.546s-7.505 0-9.377.504A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.504 9.376.504 9.376.504s7.505 0 9.377-.504a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+<a href="https://www.instagram.com/royal.target/" target="_blank" rel="noopener" class="sl c-instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+<a href="https://www.facebook.com/royaltargetmusic" target="_blank" rel="noopener" class="sl c-facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+<a href="https://github.com/RoyalTarget/royal-target-song-primer" target="_blank" rel="noopener" class="sl c-github" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+<a href="https://www.jango.com/music/Royal+Target" target="_blank" rel="noopener" class="sl c-jango" aria-label="Jango Radio"><img src="images/icon-jango.png" alt="" style="width:36px;height:36px;border-radius:8px"></a>
+<a href="https://www.youtube.com/@royaltarget7388" target="_blank" rel="noopener" class="sl c-youtube" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.546 12 3.546 12 3.546s-7.505 0-9.377.504A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.504 9.376.504 9.376.504s7.505 0 9.377-.504a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+</div>
+<div class="connect-notes fi">
+<p class="connect-note"><strong>New music alerts.</strong> No newsletter tool, no tracking &mdash; just drop me a line and I&rsquo;ll send you a short note when a new song is out.<br><a class="btn-line" href="mailto:info@royaltarget.de?subject=Release%20alerts&amp;body=Hi%20Andr%C3%A9%2C%20please%20let%20me%20know%20when%20there%27s%20new%20Royal%20Target%20music.">Notify me</a></p>
+<p class="connect-note"><strong>Munich musician?</strong> Royal Target might become a full band one day. Bass, drums, synth &mdash; or up for a remix or collab? <a href="mailto:info@royaltarget.de?subject=Collab%20%2F%20Band" style="color:var(--cream)">Get in touch</a>.</p>
 </div>
 </section>
 
 </main>
 
 <!-- IMPRESSUM -->
-<div class="lp" id="imp">
+<div class="lp" id="imp" lang="de">
 <h1>Impressum</h1>
 <div class="lc">
-<h2>Angaben gem&auml;&szlig; &sect; 5 TMG</h2>
+<h2>Angaben gem&auml;&szlig; &sect; 5 DDG</h2>
 <p>Andr&eacute; Lange<br>Vingerstra&szlig;e 47<br>81375 M&uuml;nchen<br>Deutschland</p>
 <h2>Kontakt</h2>
-<p>Telefon: +49 176 62786503<br>E-Mail: <a href="/cdn-cgi/l/email-protection#2f464149406f5d40564e435b4e5d484a5b014b4a"><span class="__cf_email__" data-cfemail="abc2c5cdc4ebd9c4d2cac7dfcad9cccedf85cfce">[email&#160;protected]</span></a></p>
+<p>Telefon: +49 176 62786503<br>E-Mail: <a href="mailto:info@royaltarget.de">info@royaltarget.de</a></p>
 <h2>Umsatzsteuer</h2>
 <p>Gem&auml;&szlig; &sect; 19 UStG wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung).</p>
-<h2>Verantwortlich f&uuml;r den Inhalt nach &sect; 55 Abs. 2 RSt V</h2>
+<h2>Verantwortlich f&uuml;r den Inhalt nach &sect; 18 Abs. 2 MStV</h2>
 <p>Andr&eacute; Lange<br>Vingerstra&szlig;e 47<br>81375 M&uuml;nchen</p>
 <h2>Haftungsausschluss</h2>
 <p>Trotz sorgf&auml;ltiger inhaltlicher Kontrolle &uuml;bernehmen wir keine Haftung f&uuml;r die Inhalte externer Links. F&uuml;r den Inhalt der verlinkten Seiten sind ausschlie&szlig;lich deren Betreiber verantwortlich.</p>
 <h2>Urheberrecht</h2>
 <p>Die durch den Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielf&auml;ltigung, Bearbeitung, Verbreitung und jede Art der Verwertung au&szlig;erhalb der Grenzen des Urheberrechts bed&uuml;rfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers. Alle Fotografien auf dieser Website sind Eigentum von Andr&eacute; Lange / Royal Target.</p>
-<a href="#" class="lb" onclick="showMain();return false;">&larr; Back to Homepage</a>
+<a href="#" class="lb" onclick="goHome();return false;">&larr; Back to Homepage</a>
 </div>
 </div>
 
 <!-- DATENSCHUTZ -->
-<div class="lp" id="dse">
+<div class="lp" id="dse" lang="de">
 <h1>Datenschutzerkl&auml;rung</h1>
 <div class="lc">
 
@@ -555,7 +804,7 @@ footer a:hover{color:var(--red)}
 <p>Die folgenden Hinweise geben einen einfachen &Uuml;berblick dar&uuml;ber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene Daten sind alle Daten, mit denen Sie pers&ouml;nlich identifiziert werden k&ouml;nnen. Ausf&uuml;hrliche Informationen zum Thema Datenschutz entnehmen Sie der nachfolgenden Datenschutzerkl&auml;rung.</p>
 
 <h2>2. Verantwortlicher</h2>
-<p>Andr&eacute; Lange<br>Vingerstra&szlig;e 47<br>81375 M&uuml;nchen<br>Deutschland<br>E-Mail: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="e881868e87a89a879189849c899a8f8d9cc68c8d">[email&#160;protected]</a></p>
+<p>Andr&eacute; Lange<br>Vingerstra&szlig;e 47<br>81375 M&uuml;nchen<br>Deutschland<br>E-Mail: <a href="mailto:info@royaltarget.de">info@royaltarget.de</a></p>
 <p>Der Verantwortliche entscheidet allein oder gemeinsam mit anderen &uuml;ber die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten.</p>
 
 <h2>3. Hosting</h2>
@@ -584,6 +833,7 @@ footer a:hover{color:var(--red)}
 <p><strong>YouTube (Google):</strong> Links zu YouTube-Videos. Anbieter: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Datenschutzerkl&auml;rung</a>.</p>
 <p><strong>Redbubble:</strong> Links zum Merch-Shop. Anbieter: Redbubble Ltd, Melbourne, Australien. <a href="https://www.redbubble.com/de/privacy" target="_blank" rel="noopener">Redbubble Datenschutz</a>.</p>
 <p><strong>GitHub:</strong> Links zu &ouml;ffentlichen Repositories. Anbieter: GitHub, Inc., San Francisco, USA (Microsoft Corporation). <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Datenschutz</a>.</p>
+<p><strong>Jango Radio:</strong> Link zum K&uuml;nstlerprofil. Anbieter: Jango.com, USA. <a href="https://www.jango.com/privacy" target="_blank" rel="noopener">Jango Datenschutz</a>.</p>
 <p><strong>Facebook:</strong> Links zum Facebook-Profil. Anbieter: Meta Platforms Ireland Limited, Dublin, Irland. <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">Facebook Datenschutzrichtlinie</a>.</p>
 
 <h2>8. E-Mail-Kontakt</h2>
@@ -592,32 +842,38 @@ footer a:hover{color:var(--red)}
 <h2>9. Ihre Rechte als betroffene Person</h2>
 <p>Sie haben gegen&uuml;ber dem Verantwortlichen folgende Rechte hinsichtlich Ihrer personenbezogenen Daten:</p>
 <p>&bull; <strong>Recht auf Auskunft</strong> (Art.&nbsp;15 DSGVO)<br>&bull; <strong>Recht auf Berichtigung</strong> (Art.&nbsp;16 DSGVO)<br>&bull; <strong>Recht auf L&ouml;schung</strong> (Art.&nbsp;17 DSGVO)<br>&bull; <strong>Recht auf Einschr&auml;nkung der Verarbeitung</strong> (Art.&nbsp;18 DSGVO)<br>&bull; <strong>Recht auf Daten&uuml;bertragbarkeit</strong> (Art.&nbsp;20 DSGVO)<br>&bull; <strong>Recht auf Widerspruch</strong> (Art.&nbsp;21 DSGVO)</p>
-<p>Zur Aus&uuml;bung Ihrer Rechte wenden Sie sich bitte an: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="452c2b232a05372a3c24293124372220316b2120">[email&#160;protected]</a></p>
+<p>Zur Aus&uuml;bung Ihrer Rechte wenden Sie sich bitte an: <a href="mailto:info@royaltarget.de">info@royaltarget.de</a></p>
 
 <h2>10. Beschwerderecht bei einer Aufsichtsbeh&ouml;rde</h2>
 <p>Unbeschadet eines anderweitigen verwaltungsrechtlichen oder gerichtlichen Rechtsbehelfs steht Ihnen das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbeh&ouml;rde zu, insbesondere in dem Mitgliedstaat Ihres gew&ouml;hnlichen Aufenthaltsorts, Ihres Arbeitsplatzes oder des Orts des mutma&szlig;lichen Versto&szlig;es.</p>
 <p>Die zust&auml;ndige Aufsichtsbeh&ouml;rde ist:<br>Bayerisches Landesamt f&uuml;r Datenschutzaufsicht (BayLDA)<br>Promenade 18, 91522 Ansbach<br><a href="https://www.lda.bayern.de" target="_blank" rel="noopener">www.lda.bayern.de</a></p>
 
-<p><em>Stand: M&auml;rz 2026</em></p>
-<a href="#" class="lb" onclick="showMain();return false;">&larr; Back to Homepage</a>
+<p><em>Stand: November 2026</em></p>
+<a href="#" class="lb" onclick="goHome();return false;">&larr; Back to Homepage</a>
 </div>
 </div>
 
 <footer>
 <div class="fl">
-<a href="#" onclick="showLegal('imp');return false;">Impressum</a>
-<a href="#" onclick="showLegal('dse');return false;">Datenschutz</a>
+<a href="#impressum">Impressum</a>
+<a href="#datenschutz">Datenschutz</a>
 </div>
 <p>&copy; 2026 Royal Target &middot; Andr&eacute; Lange &middot; Munich, Germany &middot; royaltarget.de</p>
 </footer>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script>
 const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')})},{threshold:.1});
 document.querySelectorAll('.fi').forEach(el=>obs.observe(el));
-window.addEventListener('scroll',()=>{document.querySelector('nav').style.padding=window.scrollY>50?'.5rem 2rem':'.8rem 2rem'});
+var navEl=document.querySelector('nav');window.addEventListener('scroll',()=>{navEl.classList.toggle('scrolled',window.scrollY>50)},{passive:true});
 function showLegal(id){document.getElementById('mc').style.display='none';document.querySelectorAll('.lp').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0);document.querySelector('.nav-links').classList.remove('active')}
 function showMain(){document.getElementById('mc').style.display='block';document.querySelectorAll('.lp').forEach(p=>p.classList.remove('active'));document.querySelector('.nav-links').classList.remove('active')}
+function goHome(){showMain();if(location.hash)history.pushState(null,'',location.pathname);window.scrollTo(0,0)}
+var legalRoutes={'#impressum':'imp','#datenschutz':'dse'};
+function route(){var h=location.hash;if(legalRoutes[h]){showLegal(legalRoutes[h]);return}if(document.querySelector('.lp.active'))showMain();var el=h.length>1&&document.getElementById(decodeURIComponent(h.slice(1)));if(el&&el.classList.contains('sc')){document.querySelectorAll('.sc.hl').forEach(x=>x.classList.remove('hl'));el.classList.add('hl','visible');setTimeout(function(){el.scrollIntoView({block:'center'})},50)}}
+window.addEventListener('hashchange',route);route();
+var wipOpener=null;
 function openWipPlayer(title,type,src,lyricsId){
+wipOpener=document.activeElement;
 var o=document.getElementById('wipPlayer');
 document.getElementById('wipPlayerTitle').textContent=title;
 var c=document.getElementById('wipPlayerContent');
@@ -626,11 +882,15 @@ if(type==='audio'){html='<audio controls autoplay><source src="'+src+'" type="au
 else{html='<video controls autoplay playsinline><source src="'+src+'" type="video/mp4">Your browser does not support video.</video>'}
 if(lyricsId){var lEl=document.getElementById(lyricsId);if(lEl){html+='<div class="wip-lyrics">'+lEl.innerHTML+'</div>'}}
 c.innerHTML=html;
-o.classList.add('active');document.body.style.overflow='hidden'}
-function closeWipPlayer(){var o=document.getElementById('wipPlayer');o.classList.remove('active');document.getElementById('wipPlayerContent').innerHTML='';document.body.style.overflow=''}
+o.classList.add('active');document.body.style.overflow='hidden';o.querySelector('.wip-player-close').focus()}
+function closeWipPlayer(){var o=document.getElementById('wipPlayer');if(!o.classList.contains('active'))return;o.classList.remove('active');document.getElementById('wipPlayerContent').innerHTML='';document.body.style.overflow='';if(wipOpener&&wipOpener.focus)wipOpener.focus()}
+document.getElementById('wipPlayer').addEventListener('click',function(e){if(e.target===this)closeWipPlayer()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeWipPlayer()});
+document.querySelectorAll('.sticker[role=button]').forEach(function(st){st.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();st.click()}})});
+(function(){var b=document.getElementById('copyBio');if(!b||!navigator.clipboard)return;b.addEventListener('click',function(){navigator.clipboard.writeText(document.getElementById('epkBio').textContent).then(function(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy bio'},2000)})})})();
 (function(){var bg1=document.getElementById('photoBg1'),bg2=document.getElementById('photoBg2'),show1=true;if(bg1&&bg2){setInterval(function(){if(show1){bg1.classList.remove('fade-in');bg1.classList.add('fade-out');bg2.classList.remove('fade-out');bg2.classList.add('fade-in')}else{bg2.classList.remove('fade-in');bg2.classList.add('fade-out');bg1.classList.remove('fade-out');bg1.classList.add('fade-in')}show1=!show1},5000)}})();
-document.querySelector('.hamburger').addEventListener('click',function(e){e.stopPropagation();document.querySelector('.nav-links').classList.toggle('active')});
-document.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.nav-links').classList.remove('active')})});
+document.querySelector('.hamburger').addEventListener('click',function(e){e.stopPropagation();var open=document.querySelector('.nav-links').classList.toggle('active');this.setAttribute('aria-expanded',open)});
+document.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.nav-links').classList.remove('active');document.querySelector('.hamburger').setAttribute('aria-expanded','false')})});
 </script>
 </body>
 </html>
